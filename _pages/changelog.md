@@ -6,6 +6,21 @@ include_in_header: true
 
 <br>
 
+### `New & Improvements`
+# **Version 2.0**
+
+## New
+- More than clothing: track toys, gear and books alongside clothing, by age — with language for books.
+- Reserve any kids' item for the next child and the fit reminder is set automatically. Adjust the date any time if they grow faster or slower, and items surface as Ready Soon when they're approaching the right size or age.
+- Adult items too: store your camping tent, skis or seasonal gear, know where it's packed, and set your own reminder to take it out.
+- Pro Forever: a one-time purchase option alongside yearly Pro.
+
+## Improvements
+- Filter by item type, and see each item's type right in the list.
+- Existing items are untouched — everything you already tracked is still here.
+
+---
+
 ### `Improvements`
 # **Version 1.1.1**
 
