@@ -13,6 +13,9 @@ include_in_header: true
 - More than clothing: track toys, gear and books alongside clothing, by age — with language for books.
 - Reserve any kids' item for the next child and the fit reminder is set automatically. Adjust the date any time if they grow faster or slower, and items surface as Ready Soon when they're approaching the right size or age.
 - Adult items too: store your camping tent, skis or seasonal gear, know where it's packed, and set your own reminder to take it out.
+- Loose items: gear and toys that don't go in a box can sit loose in a location — pick Loose items when choosing storage.
+- Donate items: donate an item from its Edit screen, with an optional recipient and date. Donated items live in the Storage tab, don't count against the free limit, and can be restored any time.
+- Emoji avatars: give each family member an emoji avatar instead of a photo.
 - Pro Forever: a one-time purchase option alongside yearly Pro.
 
 ## Improvements
