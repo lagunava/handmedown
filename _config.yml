@@ -13,7 +13,7 @@ presskit_download_link                    :                                     
 app_icon                                  : assets/HandMeDown_AppStoreIcon.png                      # Automatically populates if not set and if iOS app ID is set.  Otherwise enter path to icon file manually.
 app_name                                  : Hand Me Down                                          # Automatically populates if not set and if iOS app ID is set.  Otherwise enter manually.
 app_price                                 : Free                                          # Automatically populates if not set and if iOS app ID is set.  Otherwise enter manually.
-app_description                           : Stop losing track of saved kids' (and adult) clothes.  Log size, notes, photos, and where you stored it. Get a reminder when it's ready to wear.
+app_description                           : Clothing, toys, gear and books for the whole family. Reserve kids' items for the next child and Hand Me Down predicts when they'll fit — with an automatic reminder you can adjust any time. Track adult gear too, from camping tents to skis, and know where it's stored.
 
 enable_smart_app_banner                   : true                                      # Set to true to show a smart app banner at top of page on mobile devices.
 
@@ -38,39 +38,33 @@ mastodon_link                             : # https://mastodon.social/@ebaehr
 # Feature List                            Edit, add or remove features to be presented.
 features                                  :
 
-  - title                                 : Add items fast
-    description                           : Snap a photo, pick a size, and save it—your hand-me-down inventory builds up in minutes.
-    fontawesome_icon_name                 : camera
+  - title                                 : More than clothing
+    description                           : Track clothing, toys, gear and books in one place — by size for clothes, by age for toys, gear and books.
+    fontawesome_icon_name                 : boxes
 
-  - title                                 : Not just hand-me-downs
-    description                           : Track new clothes too—holiday gifts, deal finds, or anything that isn’t the right fit yet.
-    fontawesome_icon_name                 : tag
-    
-  - title                                 : Reserve for a family member
-    description                           : Claim items for a specific member so you know exactly who it’s for.
-    fontawesome_icon_name                 : child
+  - title                                 : Predicts when it fits
+    description                           : Kids' items surface as Ready Soon when they're approaching the right size or age, so nothing comes out a season too late.
+    fontawesome_icon_name                 : clock
 
-  - title                                 : Get reminders
-    description                           : Get notified when it’s time to bring out the next size.
+  - title                                 : Reserve, reminder set
+    description                           : Reserve an item for a child and the fit reminder is set automatically. Growing faster or slower? Adjust the date any time.
     fontawesome_icon_name                 : bell
 
-  - title                                 : Know what’s in use
-    description                           : Track what’s currently being worn so you don’t lose items in the shuffle.
-    fontawesome_icon_name                 : tshirt
+  - title                                 : Adult items too
+    description                           : Store your camping tent, skis or seasonal gear, know exactly where it's packed, and set your own reminder to take it out.
+    fontawesome_icon_name                 : home
 
-  - title                                 : Find what’s stored
-    description                           : Keep tabs on what’s packed away so the right box is easy to grab later.
+  - title                                 : Know what's in use
+    description                           : Track what's currently being used, and by whom, so items don't get lost in the shuffle.
+    fontawesome_icon_name                 : child
+
+  - title                                 : Find what's stored
+    description                           : Keep tabs on what's packed away, and in which box, so the right one is easy to grab later.
     fontawesome_icon_name                 : box-open
 
   - title                                 : Simple pricing
-    description                           : Track up to 5 items for free. Upgrade to Pro for $3.99/year (USD worldwide, $3.99/year in Canada).
+    description                           : Track up to 5 items for free. Upgrade to Pro for $5.99/year, or Pro Forever for $14.99 once.
     fontawesome_icon_name                 : tag
-
-
-
-  - title                                 : # New Feature Title
-    description                           : # New Feature Description
-    fontawesome_icon_name                 : # Enter Font Awesome icon name (e.g. star). Find icons on fontawesome.com/icons.
 
 
 
